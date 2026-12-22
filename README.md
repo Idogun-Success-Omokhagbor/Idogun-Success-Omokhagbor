@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="ISO · Idogun Success Omokhagbor · Web, mobile and AI, built end to end." width="100%">
+  <img src="banner.jpg" alt="Idogun Success Omokhagbor, software engineer: full-stack, mobile and AI/ML" width="100%">
 </p>
 
 Full-stack, mobile and AI developer: one developer for your web, mobile and AI products, built end to end.
