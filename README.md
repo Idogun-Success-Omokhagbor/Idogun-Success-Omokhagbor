@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://idogunsuccessomokhagbor.com"><img src="https://img.shields.io/badge/Website-111112?style=flat-square&logo=googlechrome&logoColor=f1f0ec" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/idogun-success-omokhagbor-96a628319/"><img src="https://img.shields.io/badge/LinkedIn-111112?style=flat-square&logo=linkedin&logoColor=f1f0ec" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/idogun-success-omokhagbor/"><img src="https://img.shields.io/badge/LinkedIn-111112?style=flat-square&logo=linkedin&logoColor=f1f0ec" alt="LinkedIn"></a>
   <a href="mailto:hello@idogunsuccessomokhagbor.com"><img src="https://img.shields.io/badge/Email-111112?style=flat-square&logo=maildotru&logoColor=f1f0ec" alt="Email"></a>
   <a href="https://wa.me/2349020373018"><img src="https://img.shields.io/badge/WhatsApp-111112?style=flat-square&logo=whatsapp&logoColor=f1f0ec" alt="WhatsApp"></a>
 </p>
@@ -34,4 +34,4 @@ Fixes reviewed and merged by the maintainers of [AntennaPod](https://github.com/
 
 ### Get in touch
 
-[hello@idogunsuccessomokhagbor.com](mailto:hello@idogunsuccessomokhagbor.com) · [LinkedIn](https://www.linkedin.com/in/idogun-success-omokhagbor-96a628319/) · [WhatsApp](https://wa.me/2349020373018) · [idogunsuccessomokhagbor.com](https://idogunsuccessomokhagbor.com)
+[hello@idogunsuccessomokhagbor.com](mailto:hello@idogunsuccessomokhagbor.com) · [LinkedIn](https://www.linkedin.com/in/idogun-success-omokhagbor/) · [WhatsApp](https://wa.me/2349020373018) · [idogunsuccessomokhagbor.com](https://idogunsuccessomokhagbor.com)
