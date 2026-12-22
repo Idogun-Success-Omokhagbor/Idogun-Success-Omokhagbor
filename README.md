@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.jpg" alt="Idogun Success Omokhagbor, software engineer: full-stack, mobile and AI/ML" width="100%">
+  <img src="banner.jpg" alt="ISO · Idogun Success Omokhagbor, software engineer: full-stack, mobile and AI/ML" width="100%">
 </p>
 
 # Idogun Success Omokhagbor
