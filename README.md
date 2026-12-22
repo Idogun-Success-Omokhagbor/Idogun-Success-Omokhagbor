@@ -13,7 +13,7 @@
   <a href="https://wa.me/2349020373018"><img src="https://img.shields.io/badge/WhatsApp-111112?style=flat-square&logo=whatsapp&logoColor=f1f0ec" alt="WhatsApp"></a>
 </p>
 
-I take products from the first call to launch and keep them running: web platforms, iOS and Android apps, and AI features that do real work on real data. Building software since 2023, with 50+ projects delivered for clients in 7+ countries. I'm the sole developer of AIRO, and I work with A Bit Digital in Hong Kong on a knowledge management portal for a major government department.
+I take products from the first call to launch and keep them running: web platforms, iOS and Android apps, and AI features that do real work on real data. Building software since 2023, with 50+ projects delivered for clients in 7+ countries. I'm the sole developer of AIRO.
 
 ### What I work with
 
