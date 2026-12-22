@@ -22,7 +22,7 @@ I take products from the first call to launch and keep them running: web platfor
 **Backend and data** · Python, FastAPI, Java, PHP, PostgreSQL, MySQL, Redis<br>
 **AI and automation** · OpenAI API, LLM workflows, n8n
 
-### Selected work
+### Built
 
 - **AIRO** · A clinical-trial expert's method, turned into a live AI platform. A full site review went from a month to 5 hours.
 - **Doud Recovery** · A 100K+ download Android app, rebuilt to start fast and run smoothly. Slow starts fell from 10.5% to 2.5%. · [Google Play](https://play.google.com/store/apps/details?id=com.doudtech.doudrecovery)
