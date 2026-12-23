@@ -30,7 +30,7 @@ I take products from the first call to launch and keep them running: web platfor
 
 ### Open source
 
-Fixes reviewed and merged by the maintainers of [AntennaPod](https://github.com/AntennaPod/AntennaPod), [Lawnchair](https://github.com/LawnchairLauncher/lawnchair) and [KeePassXC](https://github.com/keepassxreboot/keepassxc). [All merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3AIdogun-Success-Omokhagbor+is%3Amerged+is%3Apublic+-user%3AIdogun-Success-Omokhagbor)
+Fixes reviewed and merged by the maintainers of [AntennaPod](https://github.com/AntennaPod/AntennaPod), [Lawnchair](https://github.com/LawnchairLauncher/lawnchair), [KeePassXC](https://github.com/keepassxreboot/keepassxc) and [Markor](https://github.com/gsantner/markor). [All merged pull requests →](https://github.com/pulls?q=is%3Apr+author%3AIdogun-Success-Omokhagbor+is%3Amerged+is%3Apublic+-user%3AIdogun-Success-Omokhagbor)
 
 ### Get in touch
 
